@@ -1,0 +1,14 @@
+# Logs originais não publicados
+evidences/raw/
+
+# Arquivos temporários Python
+__pycache__/
+*.pyc
+
+# Credenciais e chaves
+.env
+*.pem
+*.key
+
+# Arquivos do macOS
+.DS_Store
