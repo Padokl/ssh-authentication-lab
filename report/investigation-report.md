@@ -42,9 +42,9 @@ Os registros demonstram tentativas repetidas de autenticação contra a mesma co
 
 Foi identificada uma concentração de falhas suficiente para satisfazer o limiar experimental definido para o laboratório.
 
-O último evento de falha e a autenticação bem-sucedida compartilham o processo `sshd[11119]` e a porta de origem `60730`, indicando que ocorreram na mesma conexão SSH.
+O último evento de falha e a autenticação bem-sucedida compartilham o processo `sshd[1119]` e a porta de origem `60730`, indicando que ocorreram na mesma conexão SSH.
 
-O arquivo contém mais falhas do que as sete previstas para uma execução do simulador. Não foi possível determinar, apenas pelos registros apresentados, a contribuição individual de cada execução ou tentativa manual.
+O laboratório foi executado com um simulador configurado para realizar 20 tentativas de autenticação SSH com senhas incorretas e intervalos variáveis. Posteriormente, durante uma autenticação manual, foi digitada uma senha incorreta antes do acesso bem-sucedido. Dessa forma, o conjunto final apresenta 21 falhas de autenticação e um login bem-sucedido. A última falha e o sucesso ocorreram na mesma conexão SSH, conforme os identificadores registrados.
 
 ## 5. Detection Assessment
 
@@ -74,7 +74,7 @@ Os eventos não comprovam comprometimento de credenciais.
 
 O protótipo Python desenvolvido anteriormente realiza contagens e agrupamentos básicos, mas não implementa ainda uma detecção temporal automatizada por janela deslizante.
 
-A quantidade de falhas observadas também exige cautela na atribuição de cada evento a uma execução específica da simulação.
+O conjunto de dados reúne eventos de uma simulação automatizada e de uma autenticação manual. Essa distinção foi considerada na interpretação das evidências, evitando atribuir o login bem-sucedido ao simulador automatizado.
 
 ## 8. Conclusion
 

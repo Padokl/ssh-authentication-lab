@@ -55,7 +55,7 @@ for ip in falhas_por_ip:
 print("Total de falhas:", falhas)
 print("Total de sucessos:", sucessos)
 
-if falhas >= 3:
+if falhas >= 5:
 	print("ALERTA: Multiplas falhas de autenticacao!")
 else:
 	print("Nenhum alerta gerado.")

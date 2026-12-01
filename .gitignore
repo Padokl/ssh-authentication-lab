@@ -1,14 +1,16 @@
-# Logs originais não publicados
+# Dados privados do laboratório
 evidences/raw/
 
-# Arquivos temporários Python
+# Python
 __pycache__/
 *.pyc
+.venv/
 
-# Credenciais e chaves
+# Credenciais
 .env
 *.pem
 *.key
 
-# Arquivos do macOS
+# macOS
 .DS_Store
+__MACOSX/
